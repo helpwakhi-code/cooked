@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Aris A monogram">
+  <defs>
+    <radialGradient id="arisBg" cx="50%" cy="36%" r="72%">
+      <stop offset="0" stop-color="#2c124b"/>
+      <stop offset="0.58" stop-color="#170a29"/>
+      <stop offset="1" stop-color="#08040f"/>
+    </radialGradient>
+    <linearGradient id="arisViolet" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#b69cff"/>
+      <stop offset="0.42" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#4a1a8a"/>
+    </linearGradient>
+    <linearGradient id="arisGold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8e6a6"/>
+      <stop offset="0.48" stop-color="#d9b563"/>
+      <stop offset="1" stop-color="#a8782f"/>
+    </linearGradient>
+    <radialGradient id="arisAura" cx="50%" cy="45%" r="52%">
+      <stop offset="0" stop-color="#8b5cf6" stop-opacity="0.44"/>
+      <stop offset="0.62" stop-color="#6d28d9" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#6d28d9" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="arisGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <circle cx="256" cy="256" r="250" fill="url(#arisBg)"/>
+  <circle cx="256" cy="256" r="250" fill="url(#arisAura)"/>
+  <circle cx="256" cy="256" r="241" fill="none" stroke="url(#arisGold)" stroke-width="2.5" opacity="0.9"/>
+  <circle cx="256" cy="256" r="225" fill="none" stroke="#8b5cf6" stroke-width="1" opacity="0.42"/>
+
+  <g filter="url(#arisGlow)">
+    <path d="M256 86 122 418h66l68-194Z" fill="url(#arisViolet)"/>
+    <path d="M256 86 390 418h-66l-68-194Z" fill="url(#arisViolet)"/>
+    <path d="M256 86l-21 64 21-15 21 15Z" fill="url(#arisGold)"/>
+    <rect x="177" y="317" width="158" height="31" rx="9" fill="url(#arisGold)"/>
+  </g>
+
+  <path d="M196 432 256 446l60-14" fill="none" stroke="url(#arisGold)" stroke-width="2" opacity="0.52"/>
+  <circle cx="256" cy="469" r="3.6" fill="url(#arisGold)" opacity="0.9"/>
+</svg>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0d0716" />
+    <meta
+      name="description"
+      content="Aris Attorneys at Law — a fictional law firm portfolio concept for corporate law, litigation, contract drafting, legal consultations and case management. Counsel with conviction."
+    />
+    <meta property="og:title" content="Aris Attorneys at Law — Counsel with Conviction" />
+    <meta
+      property="og:description"
+      content="Explore the Aris chambers: a cinematic fictional law firm concept covering corporate law, litigation, contract drafting, legal consultations and case management."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="/brand/mark.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/brand/mark.svg" />
+    <title>Aris Attorneys at Law — Counsel with Conviction</title>
+  </head>
+  <body>
+    <a class="skip-link" href="#reading-site">Skip the 3D tour and read the site</a>
+
+    <div id="app">
+      <section
+        class="loader"
+        id="loading-screen"
+        aria-label="Loading the Aris website"
+        aria-busy="true"
+      >
+        <div class="loader__aura" aria-hidden="true"></div>
+        <div class="loader__architecture" aria-hidden="true">
+          <svg viewBox="0 0 760 640" focusable="false">
+            <defs>
+              <linearGradient id="arch-stroke" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#e8cf8f" stop-opacity=".12" />
+                <stop offset=".52" stop-color="#e8cf8f" stop-opacity=".8" />
+                <stop offset="1" stop-color="#c9a24b" stop-opacity=".18" />
+              </linearGradient>
+              <radialGradient id="arch-light">
+                <stop offset="0" stop-color="#c9a24b" stop-opacity=".13" />
+                <stop offset="1" stop-color="#c9a24b" stop-opacity="0" />
+              </radialGradient>
+            </defs>
+            <ellipse class="loader-arch-light" cx="380" cy="320" rx="230" ry="250" />
+            <path
+              class="loader-arch-glow"
+              d="M142 574V278C142 143 248 42 380 42s238 101 238 236v296"
+            />
+            <path
+              class="loader-arch-line"
+              d="M142 574V278C142 143 248 42 380 42s238 101 238 236v296"
+            />
+            <path class="loader-arch-fine" d="M178 574V280c0-114 88-202 202-202s202 88 202 202v294" />
+            <path class="loader-arch-fine" d="M142 574h476M116 592h528M148 574l-74 36m110-36-42 36m500-36 74 36m-110-36 42 36" />
+            <path class="loader-arch-floor" d="M380 574 170 632m210-58-112 58m112-58-28 58m28-58 28 58m-28-58 112 58m-112-58 210 58M116 610h528M150 626h460" />
+          </svg>
+        </div>
+        <div class="loader__frame">
+          <div class="loader__brand">
+            <div class="loader__mark-shell">
+              <img src="/brand/mark.svg" alt="Aris A monogram" class="loader__mark" width="118" height="118" />
+            </div>
+            <p class="loader__name"><span>Entering the</span> <b>Aris</b> <span>Chambers</span></p>
+            <p class="loader__tagline">A considered practice, rendered in 3D.</p>
+          </div>
+
+          <div class="loader__progress">
+            <div
+              class="loader__bar"
+              id="loader-bar"
+              role="progressbar"
+              aria-valuemin="0"
+              aria-valuemax="100"
+              aria-valuenow="0"
+              aria-valuetext="Preparing the chambers"
+            >
+              <span class="loader__fill" id="loader-fill"></span>
+            </div>
+            <div class="loader__meta">
+              <span id="loader-status" role="status" aria-live="polite">Preparing the chambers</span>
+              <span id="loader-percent">00</span>
+            </div>
+          </div>
+        </div>
+        <p class="loader__foot">A fictional law firm · Mbabane, Eswatini</p>
+      </section>
+
+      <div class="cinema" id="cinema" hidden>
+        <div class="stage" id="stage">
+          <canvas
+            id="scene-canvas"
+            aria-hidden="true"
+            tabindex="-1"
+            role="presentation"
+          ></canvas>
+          <div class="stage__wash" aria-hidden="true"></div>
+          <div class="stage__vignette" aria-hidden="true"></div>
+          <div class="stage__grain" aria-hidden="true"></div>
+
+          <header class="site-header" id="site-header">
+            <button class="brand-link" type="button" data-go="home" aria-label="Aris Attorneys at Law — return to reception">
+              <img src="/brand/mark.svg" alt="" class="brand-link__mark" width="38" height="38" />
+              <span class="brand-link__type">
+                <span class="brand-link__name">ARIS <b>ATTORNEYS AT LAW</b></span>
+                <span class="brand-link__tagline">COUNSEL WITH CONVICTION.</span>
+              </span>
+            </button>
+
+            <div class="header-actions">
+              <p class="scene-readout" aria-live="polite">
+                <span class="scene-readout__no" id="scene-number">01</span>
+                <span class="scene-readout__divider" aria-hidden="true"></span>
+                <span class="scene-readout__stage" id="scene-stage">Reception</span>
+              </p>
+              <button class="quiet-button quiet-button--reading" id="reading-toggle" type="button" aria-label="Switch to reading view">
+                <svg class="quiet-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                  <path d="M2.5 3.5h4a2 2 0 0 1 2 2v7h-4a2 2 0 0 0-2 1zM13.5 3.5h-3a2 2 0 0 0-2 2v7h3a2 2 0 0 1 2 1z" />
+                </svg>
+                <span class="quiet-button__label">Reading view</span>
+              </button>
+              <button
+                class="menu-button"
+                id="menu-toggle"
+                type="button"
+                aria-label="Open scene menu"
+                aria-expanded="false"
+                aria-controls="scene-menu"
+              >
+                <span>Scenes</span>
+                <span class="menu-button__lines" aria-hidden="true"><i></i><i></i></span>
+              </button>
+            </div>
+          </header>
+
+          <nav class="tour-rail" id="tour-rail" aria-label="Direct scene navigation">
+            <ol id="rail-list"></ol>
+          </nav>
+
+          <div class="scene-menu" id="scene-menu" hidden>
+            <div class="scene-menu__scrim" data-close-menu></div>
+            <div class="scene-menu__panel" role="dialog" aria-modal="true" aria-labelledby="menu-title">
+              <div class="scene-menu__head">
+                <p class="eyebrow" id="menu-title">The chambers</p>
+                <button class="menu-close" id="menu-close" type="button" aria-label="Close scene menu">
+                  <span aria-hidden="true"></span><span aria-hidden="true"></span>
+                </button>
+              </div>
+              <ol class="scene-menu__list" id="menu-list"></ol>
+              <div class="scene-menu__foot">
+                <img src="/brand/mark.svg" alt="" width="34" height="34" />
+                <p>Counsel with conviction.<br /><span>ARIS ATTORNEYS AT LAW</span></p>
+              </div>
+            </div>
+          </div>
+
+          <div class="scene-panels" id="scene-panels"></div>
+
+          <footer class="stage-footer">
+            <p class="scroll-cue" id="scroll-cue">
+              <span class="scroll-cue__track" aria-hidden="true"><i></i></span>
+              <span id="scroll-cue-label">Scroll to enter the chambers</span>
+            </p>
+            <p class="copyright">© <span id="year">2026</span> ARIS · FICTIONAL PORTFOLIO CONCEPT</p>
+            <button class="quiet-button stage-footer__reading quiet-button--reading" id="reading-toggle-footer" type="button" aria-label="Switch to reading view">
+              <svg class="quiet-button__icon" viewBox="0 0 16 16" aria-hidden="true">
+                <path d="M2.5 3.5h4a2 2 0 0 1 2 2v7h-4a2 2 0 0 0-2 1zM13.5 3.5h-3a2 2 0 0 0-2 2v7h3a2 2 0 0 1 2 1z" />
+              </svg>
+              <span class="quiet-button__label">Reading view</span>
+            </button>
+          </footer>
+
+          <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+          <div class="webgl-notice" id="webgl-notice" hidden>
+            <div class="webgl-notice__card">
+              <img src="/brand/mark.svg" alt="" width="58" height="58" />
+              <p class="eyebrow">ARIS ATTORNEYS AT LAW</p>
+              <h2>The 3D tour isn’t available here.</h2>
+              <p>
+                This device could not start the graphics the tour needs. The complete Aris site,
+                services and enquiry form are ready in the reading view.
+              </p>
+              <button class="button-solid" id="continue-reading" type="button">
+                <span>Continue in reading view</span>
+                <span class="button-solid__arrow" aria-hidden="true">→</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="scroll-track" id="scroll-track" aria-hidden="true"></div>
+      </div>
+
+      <main class="reading-site" id="reading-site" hidden></main>
+
+      <noscript>
+        <div class="noscript">
+          <img src="/brand/mark.svg" alt="Aris A monogram" width="72" height="72" />
+          <p class="eyebrow">ARIS ATTORNEYS AT LAW</p>
+          <h1>Counsel with conviction.</h1>
+          <p>
+            This site uses JavaScript for the cinematic chambers tour and enquiry form. Please enable
+            JavaScript to continue, or contact Aris on
+            <a href="tel:+26878268836">78268836</a> or
+            <a href="mailto:helpwakhi@gmail.com">helpwakhi@gmail.com</a>. Mbabane, Eswatini.
+          </p>
+          <p class="noscript__note">
+            Aris is a fictional law firm created for portfolio and demonstration purposes. Nothing on
+            this site constitutes legal advice.
+          </p>
+        </div>
+      </noscript>
+    </div>
+
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
